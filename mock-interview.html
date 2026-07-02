@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Mock Interview</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body class="interview-page">
+
+<header class="topbar">
+
+<div class="page-title">
+
+<i class="fas fa-robot"></i>
+
+<h2>AI Mock Interview</h2>
+
+</div>
+
+<a href="index.html" class="back-btn">
+
+<i class="fas fa-arrow-left"></i>
+
+Dashboard
+
+</a>
+
+</header>
+
+<!-- Hero -->
+
+<section class="interview-hero">
+
+<h1>🤖 AI Powered Mock Interview</h1>
+
+<p>
+
+Practice HR and Technical interview questions with a timer and instant feedback.
+
+</p>
+
+</section>
+
+<!-- Interview Card -->
+
+<div class="interview-container">
+
+<div class="question-card">
+
+<div class="interview-badges">
+
+<span class="badge">
+
+<i class="fas fa-clock"></i>
+
+30 Sec Timer
+
+</span>
+
+<span class="badge">
+
+<i class="fas fa-star"></i>
+
+AI Feedback
+
+</span>
+
+<span class="badge">
+
+<i class="fas fa-user-graduate"></i>
+
+Placement Ready
+
+</span>
+
+</div>
+
+<h2 id="question">
+
+Click <b>Start Interview</b> to begin.
+
+</h2>
+
+<textarea
+
+id="answer"
+
+rows="8"
+
+placeholder="Type your answer here..."></textarea>
+
+<div class="timer-box">
+
+<i class="fas fa-hourglass-half"></i>
+
+Time Left
+
+<h2>
+
+<span id="timer">30</span>
+
+Seconds
+
+</h2>
+
+</div>
+
+<div class="buttons">
+
+<button class="start-btn" onclick="startInterview()">
+
+<i class="fas fa-play"></i>
+
+Start
+
+</button>
+
+<button class="next-btn" onclick="nextQuestion()">
+
+<i class="fas fa-arrow-right"></i>
+
+Next
+
+</button>
+
+<button class="finish-btn" onclick="finishInterview()">
+
+<i class="fas fa-flag-checkered"></i>
+
+Finish
+
+</button>
+
+</div>
+
+<div id="feedback"></div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 AI Placement Preparation Portal
+
+<br>
+
+Developed by <strong>Sujitha</strong>
+
+</p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

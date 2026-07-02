@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Resume Analyzer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body class="resume-page">
+
+<header class="resume-header">
+
+<div class="logo">
+<i class="fas fa-file-alt"></i>
+<h2>AI Resume Analyzer</h2>
+</div>
+
+<a href="index.html" class="back-btn">
+<i class="fas fa-arrow-left"></i> Dashboard
+</a>
+
+</header>
+
+<section class="resume-hero">
+
+<h1>📄 Upload Your Resume</h1>
+
+<p>
+Get an AI-powered ATS score, skill analysis and improvement suggestions.
+</p>
+
+</section>
+
+<div class="resume-container">
+
+<div class="resume-card">
+
+<div class="upload-icon">
+
+<i class="fas fa-cloud-upload-alt"></i>
+
+</div>
+
+<h2>Upload Resume</h2>
+
+<input
+type="file"
+id="resumeFile"
+accept=".txt">
+
+<p class="or">OR</p>
+
+<textarea
+id="resumeText"
+rows="10"
+placeholder="Paste your resume here..."></textarea>
+
+<div class="btn-group">
+
+<button onclick="loadResume()">
+
+<i class="fas fa-upload"></i>
+
+Upload Resume
+
+</button>
+
+<button onclick="analyzeResume()">
+
+<i class="fas fa-magnifying-glass"></i>
+
+Analyze Resume
+
+</button>
+
+</div>
+
+</div>
+
+<div class="report-card">
+
+<h2>📊 Analysis Report</h2>
+
+<div id="result">
+
+<p>Your AI report will appear here.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 AI Placement Preparation Portal
+
+</p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
